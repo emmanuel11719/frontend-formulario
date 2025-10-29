@@ -1,0 +1,29 @@
+.tittle{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    background-color: burlywood;
+
+}
+
+h2{
+    background-color: aqua;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: end;
+}
+
+h3:hover{
+    background-color: rgb(14, 14, 49);
+    color: white;
+    cursor: default;
+}
+
+p{
+    background-color: black;
+    color: aliceblue;
+    justify-self: center;
+}
+
+table{
+    border-style: solid;
+}
+
